@@ -1,0 +1,7 @@
+.venv/
+.env*
+*.sqlite*
+*.db*
+__pycache__/
+.pytest_cache/
+siteledger-register*.json
