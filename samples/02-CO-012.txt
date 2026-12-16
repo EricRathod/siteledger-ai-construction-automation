@@ -1,0 +1,6 @@
+Project: North Loop
+Reference: CO-012
+Type: Change order
+Owner: Sara Lim
+Due: 2027-01-19
+Summary: Check revised allowance for lobby signage.

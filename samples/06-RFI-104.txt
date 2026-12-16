@@ -1,0 +1,6 @@
+Project: East Atrium
+Reference: RFI-104
+Type: RFI
+Due: 2027-01-30
+Summary: Clarify ceiling tile selection in the lobby.
+Please direct this request to Mira Chen.

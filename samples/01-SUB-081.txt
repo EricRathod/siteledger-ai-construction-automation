@@ -1,0 +1,6 @@
+Project: Cedar Quay
+Reference: SUB-081
+Type: Submittal
+Owner: Eli Roy
+Due: 2027-01-14
+Summary: Review brick colour samples.

@@ -1,0 +1,6 @@
+Project: North Loop
+Reference: SUB-084
+Type: Submittal
+Owner: Jo Diaz
+Due: 29 Jan 2027
+Summary: Review door hardware schedule.

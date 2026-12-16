@@ -1,0 +1,6 @@
+Project: East Atrium
+Reference: RFI-099
+Type: RFI
+Owner: Sam Reid
+Due: 2027-01-24
+Summary: Confirm the wall finish in room 203.

@@ -1,0 +1,50 @@
+{
+  "01-SUB-081.txt": {
+    "project": "Cedar Quay",
+    "reference": "SUB-081",
+    "kind": "Submittal",
+    "owner": "Eli Roy",
+    "due": "2027-01-14",
+    "summary": "Review brick colour samples."
+  },
+  "02-CO-012.txt": {
+    "project": "North Loop",
+    "reference": "CO-012",
+    "kind": "Change order",
+    "owner": "Sara Lim",
+    "due": "2027-01-19",
+    "summary": "Check revised allowance for lobby signage."
+  },
+  "03-SR-028.txt": {
+    "project": "Cedar Quay",
+    "reference": "SR-028",
+    "kind": "Site report",
+    "owner": "Jon Patel",
+    "due": "2027-01-21",
+    "summary": "Record completion of the reception mock-up."
+  },
+  "04-RFI-099.txt": {
+    "project": "East Atrium",
+    "reference": "RFI-099",
+    "kind": "RFI",
+    "owner": "Sam Reid",
+    "due": "2027-01-24",
+    "summary": "Confirm the wall finish in room 203."
+  },
+  "05-SUB-084.txt": {
+    "project": "North Loop",
+    "reference": "SUB-084",
+    "kind": "Submittal",
+    "owner": "Jo Diaz",
+    "due": "2027-01-29",
+    "summary": "Review door hardware schedule."
+  },
+  "06-RFI-104.txt": {
+    "project": "East Atrium",
+    "reference": "RFI-104",
+    "kind": "RFI",
+    "owner": "Mira Chen",
+    "due": "2027-01-30",
+    "summary": "Clarify ceiling tile selection in the lobby."
+  }
+}

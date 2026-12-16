@@ -1,0 +1,2 @@
+Local parser: 34/36 exact fields, 2 documents flagged out of 6.
+Median parser time: 13.88 microseconds per document (100 passes).

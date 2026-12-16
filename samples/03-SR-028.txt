@@ -1,0 +1,6 @@
+Project: Cedar Quay
+Reference: SR-028
+Type: Site report
+Owner: Jon Patel
+Due: 2027-01-21
+Summary: Record completion of the reception mock-up.
